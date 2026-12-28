@@ -31,6 +31,10 @@ This repository is the public home of the JVG-7X Framework, rebuilt in December 
 - **Digital content and storytelling**
 - **Automation for everyday workflows**
 
+## Documents
+
+- **[JVG-7X Pseudocode](pseudocode.md)** — the historical and symbolic core document, in English and Spanish.
+
 ## Author
 
 **Juan Vega — JVG 7X**
