@@ -1,3 +1,5 @@
+![Juan Vega JVG7X — JVG-7X Framework codename prompting, context persistence, Hermosillo Mexico](juan-vega-jvg7x-framework-codename-prompting-hermosillo.jpg)
+
 # JVG-7X Framework
 
 **Structured context persistence, semantic anchoring, and cross-session consistency for AI systems.**
